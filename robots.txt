@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huxin0221.github.io/sitemap.xml

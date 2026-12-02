@@ -1,0 +1,310 @@
+[
+  {
+    "year": 2025,
+    "type": "journal",
+    "title": "Dynamic mapping of network-level LTP in the hippocampus via high-resolution bioelectrical sensing",
+    "authors": [
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Brett Addison Emery",
+      "Władysław Średniawa",
+      "Daniel K Wójcik",
+      "Gerd Kempermann",
+      "Hayder Amin"
+    ],
+    "venue": "APL Bioengineering",
+    "doi": "10.1063/5.0258985",
+    "volume": "9",
+    "pages": "036109",
+    "source": "https://pub.dzne.de/record/280245/"
+  },
+  {
+    "year": 2025,
+    "type": "journal",
+    "title": "Beyond nature, nurture, and chance: Individual agency shapes divergent learning biographies and brain connectome",
+    "authors": [
+      "Warsha Barde",
+      "Jonas Renner",
+      "Brett Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Alexander Garthe",
+      "Annette E. Rünker",
+      "Hayder Amin",
+      "Gerd Kempermann"
+    ],
+    "venue": "Science Advances",
+    "doi": "10.1126/sciadv.ads7297",
+    "volume": "11",
+    "pages": "eads7297",
+    "source": "https://api.crossref.org/works/10.1126/sciadv.ads7297"
+  },
+  {
+    "year": 2025,
+    "type": "journal",
+    "title": "MEA‐seqX: High‐Resolution Profiling of Large‐Scale Electrophysiological and Transcriptional Network Dynamics",
+    "authors": [
+      "Brett Addison Emery",
+      "Xin Hu",
+      "Diana Klütsch",
+      "Shahrukh Khanzada",
+      "Ludvig Larsson",
+      "Ionut Dumitru",
+      "Jonas Frisén",
+      "Joakim Lundeberg",
+      "Gerd Kempermann",
+      "Hayder Amin"
+    ],
+    "venue": "Advanced Science",
+    "doi": "10.1002/advs.202412373",
+    "volume": "12",
+    "pages": "2412373",
+    "source": "https://api.crossref.org/works/10.1002/advs.202412373"
+  },
+  {
+    "year": 2025,
+    "type": "conference",
+    "title": "High-Density MEA Reveals Distinct Sharp-Wave Ripple Network Dynamics Across Induction Methods in the Hippocampus",
+    "authors": [
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Brett Addison Emery",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE EMBC",
+    "doi": "10.1109/embc58623.2025.11254514",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/embc58623.2025.11254514"
+  },
+  {
+    "year": 2025,
+    "type": "conference",
+    "title": "Spatiotemporal Mapping of Epileptiform Dynamics in the Hippocampal Circuit via High-Density Biosensors",
+    "authors": [
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE EMBC",
+    "doi": "10.1109/embc58623.2025.11253841",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/embc58623.2025.11253841"
+  },
+  {
+    "year": 2025,
+    "type": "conference",
+    "title": "Network-Level Characterization of Hippocampal Disruptions in Alzheimer’s Disease Using Large-Scale Electrophysiology",
+    "authors": [
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Maria Anna Maggi",
+      "Silvia Bisti",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE EMBC",
+    "doi": "10.1109/embc58623.2025.11253272",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/embc58623.2025.11253272"
+  },
+  {
+    "year": 2025,
+    "type": "conference",
+    "title": "A Computational Framework for Learning and Memory: Network Motif Evolution During LTP-Induced Plasticity",
+    "authors": [
+      "Xin Hu",
+      "Shahrukh Khanzada",
+      "Brett Addison Emery",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE EMBC",
+    "doi": "10.1109/embc58623.2025.11254218",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/embc58623.2025.11254218"
+  },
+  {
+    "year": 2024,
+    "type": "journal",
+    "title": "DENOISING: Dynamic enhancement and noise overcoming in multimodal neural observations via high-density CMOS-based biosensors",
+    "authors": [
+      "Xin Hu",
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Hayder Amin"
+    ],
+    "venue": "Frontiers in Bioengineering and Biotechnology",
+    "doi": "10.3389/fbioe.2024.1390108",
+    "volume": "12",
+    "pages": "1390108",
+    "source": "https://api.crossref.org/works/10.3389/fbioe.2024.1390108"
+  },
+  {
+    "year": 2024,
+    "type": "journal",
+    "title": "Recording and Analyzing Multimodal Large-Scale Neuronal Ensemble Dynamics on CMOS-Integrated High-Density Microelectrode Array",
+    "authors": [
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Diana Klütsch",
+      "Hayder Amin"
+    ],
+    "venue": "Journal of Visualized Experiments",
+    "doi": "10.3791/66473",
+    "volume": null,
+    "pages": null,
+    "source": "https://api.crossref.org/works/10.3791/66473"
+  },
+  {
+    "year": 2023,
+    "type": "journal",
+    "title": "High-resolution CMOS-based biosensor for assessing hippocampal circuit dynamics in experience-dependent plasticity",
+    "authors": [
+      "Brett Addison Emery",
+      "Xin Hu",
+      "Shahrukh Khanzada",
+      "Gerd Kempermann",
+      "Hayder Amin"
+    ],
+    "venue": "Biosensors and Bioelectronics",
+    "doi": "10.1016/j.bios.2023.115471",
+    "volume": "237",
+    "pages": "115471",
+    "source": "https://api.crossref.org/works/10.1016/j.bios.2023.115471"
+  },
+  {
+    "year": 2023,
+    "type": "conference",
+    "title": "Bottom-up Neurogenic-inspired Computational Model",
+    "authors": [
+      "Erdem Altuntac",
+      "Xin Hu",
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Gerd Kempermann",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE BioSensors",
+    "doi": "10.1109/biosensors58001.2023.10280794",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/biosensors58001.2023.10280794"
+  },
+  {
+    "year": 2023,
+    "type": "conference",
+    "title": "Recording Network-based Synaptic Transmission and LTP in the Hippocampal Network on a Large-scale Biosensor",
+    "authors": [
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Livia Rossi",
+      "Diana Klütsch",
+      "Erdem Altuntac",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE BioSensors",
+    "doi": "10.1109/biosensors58001.2023.10280958",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/biosensors58001.2023.10280958"
+  },
+  {
+    "year": 2023,
+    "type": "conference",
+    "title": "Pharmacologically and Electrically-induced Network-wide Activation of Olfactory Bulb with Large-scale Biosensor",
+    "authors": [
+      "Livia Rossi",
+      "Brett Addison Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE BioSensors",
+    "doi": "10.1109/biosensors58001.2023.10280876",
+    "volume": null,
+    "pages": "1-4",
+    "source": "https://api.crossref.org/works/10.1109/biosensors58001.2023.10280876"
+  },
+  {
+    "year": 2023,
+    "type": "abstract",
+    "title": "Enhancing adult neurogenesis rescues hippocampal cognitive functions in an Alzheimer’s mouse model",
+    "authors": [
+      "Chi-Chieh Lee",
+      "Brett Emery",
+      "Shahrukh Khanzada",
+      "Xin Hu",
+      "Hayder Amin",
+      "Federico Calegari"
+    ],
+    "venue": "IBRO Neuroscience Reports",
+    "doi": "10.1016/j.ibneur.2023.08.844",
+    "volume": "15",
+    "pages": "S438",
+    "source": "https://api.crossref.org/works/10.1016/j.ibneur.2023.08.844"
+  },
+  {
+    "year": 2022,
+    "type": "journal",
+    "title": "Implementation of biohybrid olfactory bulb on a high-density CMOS-chip to reveal large-scale spatiotemporal circuit information",
+    "authors": [
+      "Xin Hu",
+      "Shahrukh Khanzada",
+      "Diana Klütsch",
+      "Federico Calegari",
+      "Hayder Amin"
+    ],
+    "venue": "Biosensors and Bioelectronics",
+    "doi": "10.1016/j.bios.2021.113834",
+    "volume": "198",
+    "pages": "113834",
+    "source": "https://api.crossref.org/works/10.1016/j.bios.2021.113834"
+  },
+  {
+    "year": 2022,
+    "type": "conference",
+    "title": "Large-scale Multimodal Recordings on a High-density Neurochip: Olfactory Bulb and Hippocampal Networks",
+    "authors": [
+      "Brett A. Emery",
+      "Xin Hu",
+      "Lorenzo Maugeri",
+      "Shahrukh Khanzada",
+      "Diana Klutsch",
+      "Erdem Altuntac",
+      "Hayder Amin"
+    ],
+    "venue": "IEEE EMBC",
+    "doi": "10.1109/embc48229.2022.9871961",
+    "volume": null,
+    "pages": "3111-3114",
+    "source": "https://api.crossref.org/works/10.1109/embc48229.2022.9871961"
+  },
+  {
+    "year": 2021,
+    "type": "journal",
+    "title": "Improved Method for Efficient Generation of Functional Neurons from Murine Neural Progenitor Cells",
+    "authors": [
+      "Abhinav Soni",
+      "Diana Klütsch",
+      "Xin Hu",
+      "Judith Houtman",
+      "Nicole Rund",
+      "Asako McCloskey",
+      "Jerome Mertens",
+      "Simon T. Schafer",
+      "Hayder Amin",
+      "Tomohisa Toda"
+    ],
+    "venue": "Cells",
+    "doi": "10.3390/cells10081894",
+    "volume": "10",
+    "pages": "1894",
+    "source": "https://api.crossref.org/works/10.3390/cells10081894"
+  }
+]
